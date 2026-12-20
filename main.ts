@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse =
-  "I can't come in today: my immune system unionized overnight, went on strike, and my blanket is now negotiating its return-to-work terms.";
+  "I can't come in today: my immune system unionized overnight, went on strike, and my blanket is negotiating its return-to-work terms.";
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(out, { recursive: true });
